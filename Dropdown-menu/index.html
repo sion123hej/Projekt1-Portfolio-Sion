@@ -11,6 +11,7 @@
     <script src="menu.js" defer></script>   <!--defer betyder att skriptet kommer köras efter hela sidan har laddats. -->
 </head>
 <body>
+ <a class="skip-link" href="">skip to main content</a>
     <nav>
         <div class="flex-layout">
             <!--en SVG logo så jag kan ändra färg ... se i style.css under selector svg g path. -->
@@ -47,8 +48,14 @@
                         </ul>
                     </li> 
                     <li class="show-border"><a class="nav-link" href="#">Projekt 1</a></li>
-                    <li><a class="nav-link" href="#">Större Projekt 2</a></li>
-                    <li><a class="nav-link" href="#">Största Projekt 3</a></li>
+                    <li class="dropdown">
+                        <a class="nav-link" href="#">Projekt 2</a>
+                        <ul>
+                            <li><a href="/Projekt 2/index.html"    class="nav-link" href="#">Element och Egenskaper</a></li>
+                            <li><a href="/Projekt 2/Htmls historia.html" class="nav-link" href="#">Htmls Historia</a></li>
+                            <li><a href="/Projekt 2/tillänglighet.html" class="nav-link" href="#">Tillänglighet</a></li>
+                        </ul>
+                    <li><a class="nav-link" href="#"> Projekt 3</a></li>
                 </ul>
             </li>
             <li><a class="nav-link" href="help.html">Hjälp</a></li>
@@ -162,6 +169,20 @@
                 <p class="card-text">
                 inte gjort än                
                 
+                </div>
+            </div>
+         
+        </a>
+
+        <a href="/u8/index.html" class="card">
+            <div class="card-title">
+                <h2>Uppgift 8</h2>
+            </div>
+            <div class="card-content">
+                <p class="card-text">
+                Vi tittar på hur man kan göra lätta animationer med CSS                
+                <div class="card-image">
+                <img src="img/uppgift8.png" alt="uppgift1">
                 </div>
             </div>
          
