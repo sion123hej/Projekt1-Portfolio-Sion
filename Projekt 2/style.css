@@ -1,60 +1,101 @@
 
+* {
+  box-sizing: border-box;
+}
+
 body {
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
   background-color: #706969;
-  padding: 40px;
+  padding: 20px;
+  margin: 0;
 }
 
 main {
-
-  margin-left: 250px;
+  margin-top: 15rem; 
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 
+.Elements {
+  margin-left: 240px; 
+  margin-top: 200rem;
+}
 
-.skip-link {
+.sido-meny {
   position: fixed;
-  top: 0;
-
-  background-color: white;
-  color: black;
-
-  border: 2px solid transparent;
-
-  width: auto;
-
+  top: 120px;
+  left: 20px;
+  width: 200px;
   padding: 1rem;
-  z-index: 999999999999999;
-  translate: 0 -100%;
+  background: rgb(104, 99, 99);
+  border: 1px solid black;
+  border-radius: 10px;
+  height: fit-content;
+  max-height: 80vh; 
+  overflow-y: auto; 
 }
+
+.sido-meny h3 {
+  margin-top: 0;
+}
+
+.sido-meny ul {
+  color: black;
+  display: block;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+.sido-meny li {
+  margin-bottom: 10px;
+}
+
+.sido-meny a {
+  color: black;
+  text-decoration: none;
+  display: block;
+}
+
+.sido-meny a:hover {
+  color: red;
+}
+
+.erows, .elements {
+  display: flex;
+  border: 1px solid #565151;
+  border-bottom: 1px solid #565151;
+  background-color: #847b7b; 
+}
+
+.elements {
+  margin-top: -1px;
+}
+
+.title {
+  width: 180px; 
+  padding: 15px;
+  font-weight: bold;
+  border-right: 1px solid #565151;
+  flex-shrink: 0; 
+}
+
+.description {
+  padding: 15px;
+  line-height: 1.5;
+  color: black;
+}
+
 
 h1 {
   font-size: 2.5rem; 
   margin-bottom: 40px;
-
 }
 
-h2 {
+h2, h3, h4, h5 {
   font-size: 1.8rem;
   margin-bottom: 20px;
-}
-
-h3 {
-  font-size: 1.8rem;
-  margin-bottom: 20px;
-
-}
-
-h4 {
-  font-size: 1.8rem;
-  margin-bottom: 20px;
-
-}
-
-h5 {
-  font-size: 1.8rem;
-  margin-bottom: 20px;
-
 }
 
 h6 {
@@ -63,124 +104,97 @@ h6 {
   color: black;
 }
 
-.under_category {
-  display: flex;
-  margin-bottom: 10px;
-  font-weight: normal;
-
-
-}
-
-.erows{
-  display: flex;
-  border: 1px solid #565151;
-  border-bottom: 1px solid #565151;
-
-}
-
-.elements {
-  display: flex;
-  border: 1px solid #565151;
-  margin-top: -1px;
-
-}
-
-.title {
-
-width: 150px;
-padding: 15px;
-font-weight: bold;
-border-right: 1px solid #565151;
-
-
-}
-
-.description {
-padding: 15px;
-line-height: 1.5;
-color: black;
-
-}
-
-
-
-.sido-meny {
-position: fixed;
-top: 100px;
-left: 20px;
-
-width: 200px;
-padding: 1rem;
-
-background: rgb(104, 99, 99);
-border: 1px solid black;
-border-radius: 10px;
-
-height: fit-content;
-
-
-}
-
-.sido-meny ul{
-
-color: black;
-display: block;
-text-decoration: none;
-
-}
-
-.sido-meny a{
+.skip-link {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: white;
   color: black;
-  text-decoration: none;
+  border: 2px solid transparent;
+  width: auto;
+  padding: 1rem;
+  z-index: 999999999999999;
+  transform: translateY(-100%);
+  transition: transform 0.3s ease;
 }
 
-.sido-meny a:hover{
-  color: red;
+.skip-link:focus {
+  transform: translateY(0); 
 }
 
 
-  
-.historia {
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #847b7b;
-  max-width: 900px;
-  margin: 2rem auto;
-  padding: 2rem;
-  border-radius: 20px;
-
-
-}
-
-.histor{
+.histor {
   max-width: 900px;
   margin: auto;
   padding: 1rem;
-
 }
 
-.his1{
-
+.his1 {
   text-align: center;
   color: rgb(0, 0, 0);
 }
 
-.historiasection{
-  background: #706969;
-  padding: 1rem;
+.historiasection {
+  background: #847b7b;
+  padding: 1.5rem;
   border-radius: 10px;
+  margin-bottom: 2rem;
 }
 
-.hist{
-
-  
-  line-height: 1.3;
+.hihi{
+  margin-top: 210rem;
 }
 
-img{
-  width: auto;
+.hist {
+  line-height: 1.6;
+}
+
+.tillanglighet {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tillanglighet section {
+  background: #847b7b;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.tillanglighet p {
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%; 
+  height: auto;
   max-height: 300px;
   object-fit: cover;
   border-radius: 8px;
-  
+  margin-bottom: 15px;
+}
 
+@media (max-width: 900px) {
+  .sido-meny {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    max-height: none;
+    margin-bottom: 2rem;
+  }
+
+  .Elements {
+    margin-left: 0;
+  }
+
+  .erows {
+    flex-direction: column;
+  }
+
+  .title {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #565151;
+  }
 }
